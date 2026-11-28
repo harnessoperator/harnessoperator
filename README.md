@@ -1,4 +1,4 @@
-<a href="https://harnessoperator.io"><img src="https://harnessoperator.io/assets/og/home.png" alt="HOPE — Harness Operator. Anyone can prompt. Learn to operate." width="100%"></a>
+<a href="https://harnessoperator.io"><img src="https://harnessoperator.io/assets/og/home.png" alt="HOPE — Harness Operator. AI builds the software. You operate the harness." width="100%"></a>
 
 <h3 align="center">Anyone can prompt.<br>Learn to operate.</h3>
 
