@@ -33,7 +33,7 @@ Eight short modules, in the order you need them on a real run:
 
 ### Use free
 
-- **[harnessoperator-skills](https://github.com/kupisiewicz/harnessoperator-skills)**: ten slash commands and three hooks for Claude Code. Work survives compaction, tasks are agreed first, and claims need proof. MIT.
+- **[harnessoperator-skills](https://github.com/harnessoperator/harnessoperator-skills)**: ten slash commands and three hooks for Claude Code. Work survives compaction, tasks are agreed first, and claims need proof. MIT.
 - **[HOPE console](https://harnessoperator.io/hope/)**: a local console that shows every agent session on your machine, which is working, waiting or stuck, and what it costs. Open-source release planned.
 
 ### Go further
